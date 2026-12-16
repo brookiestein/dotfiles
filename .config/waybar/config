@@ -42,9 +42,9 @@
 
     "network": {
 	"family": "ipv4",
-	"format-wifi": "  {essid} ({signalStrength}%)",
+	"format-wifi": "  {signalStrength}%",
 	"format-ethernet": "  {ipaddr}",
-	"tooltip-format-wifi": "  {ipaddr}/{cidr} via {gwaddr}",
+	"tooltip-format-wifi": "  {essid}, {ipaddr}/{cidr} via {gwaddr}",
 	"tooltip-format-ethernet": "  {ipaddr}/{cidr} via {gwaddr}",
 	"tooltip-format-disconnected": "Disconnected",
 	"max-length": 50,
